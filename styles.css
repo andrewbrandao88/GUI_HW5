@@ -1,0 +1,99 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: #f35757;
+    font-family: Arial;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* rules and instructions */
+#How-to-play-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#instructions, #rules {
+    text-align: left;
+    background-color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    max-width: 45%;
+    line-height: 1.6;
+}
+
+#instructions h2, #rules h2 {
+    text-align: center;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    margin-top: 0;
+}
+/* end of rules and instructions */
+
+/* buttons */
+button {
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 1.25em;
+  font-weight: bold;
+  background-color: #F0EAD6;
+  color: black;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background-color: #f35757; /* Lighter brown for hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Increase shadow on hover */
+}
+/* end of buttons */
+
+/* board and rack */
+#board {
+    position: relative;
+    background: url("graphics_data/Scrabble_Board_OneLine.png") no-repeat center / contain;
+    /* margin: 50px;
+    min-height: 120px; */
+    width: 1129px;     /* match board image width */
+    height: 80px;      /* match board image height */
+    margin: 50px auto; /* center board */
+}
+
+
+#rack {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    background: url("graphics_data/scrabble-tile-holder-406774_640.png") no-repeat center / contain;
+    padding: 25px;
+    margin: 50px;
+    min-height: 120px;
+}
+
+.board-slot { /* created in js file */
+    position: absolute;
+    top: 0;
+    /* width: 75px;
+    height: 80px;*/ 
+    width: 75.27px;   /* slot width */
+    height: 80px;     /* slot height */
+}
+/* End board and rack */
+
+.tile {
+    width: 75.27px;     /* match slot width */
+    height:80px;        /* match slot height */
+    cursor: grab;
+    position: relative;
+    z-index: 10; /* makes sure the tile doesn't go behind the rack when dragged back*/
+}

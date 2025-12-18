@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Scrabble</title>
+</head>
+<body>
+
+    <h1>Scrabble</h1>
+
+    <div id="How-to-play-container">
+        <section id="instructions">
+            <h2>How to play</h2>
+        
+            <ul>
+                <li>Drag the tiles from the tile rack to the Scrabble board to form words.</li>
+                <li>To form a word, the tiles must be continuous with no spaces or gaps</li>
+                <li>Click the "Check" button to see if your word is valid and calculate your score.</li>
+                <li>If you want a new set of tiles, click the "Refresh" button</li>
+                <li>Click the "Clear" button to take all the tiles off the board and back to your tile rack</li>
+                <li>Click the "New Game" button to start the game over and play a new game</li>
+            </ul>
+        </section>
+        
+        <section id="rules">
+            <h2>Rules</h2>
+            <ul>
+                <li>A valid word is at least 2 letters long</li>
+                <li>The longest word you can create is 7 letters, corresponding to the number of tiles in your hand</li>
+                <li>Each tile has a point value corresponding to it</li>
+                <li>If any letter in your word is over a "Double Word Score", the total points of the word you formed are doubled</li>
+                <li>If any letter in your word is over a "Double Letter Score", the points of the letter covering it will be doubled</li>
+                <li>Blank tiles have no point value but can used as any English Alphabet letter you desire</li>
+                <li>This is a one lined version of scrabble, so you will not be forming words based on other words created</li>
+            </ul>
+        </section>
+    </div>
+
+    <div id="score-board">
+        Score: <span id="score">0</span> Remaining Tiles: <span id="remaining-tiles">100</span>
+    </div>
+
+    <div id="board"></div>
+    <div id="rack"></div>
+    
+    <button id="reset-btn">Refresh Tiles</button>
+    <button id="clear-btn">Clear Board</button>
+    <button id="restart-btn">Restart Game</button>
+    <button id="submit-btn">Submit Word</button>
+
+    <script src="js/Scrabble_Pieces_AssociativeArray_Jesse.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+<footer id="footer">
+    <p>&copy; 2025 Andrew Brandao</p>
+</footer>
+
+</html>
